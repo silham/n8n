@@ -152,10 +152,7 @@ API_KEY=your_api_key
 
 | Name | Description | Complexity | Services |
 |------|-------------|------------|----------|
-| [Customer Support Automation](./communication/customer-support-automation/) | Automatically route and respond to customer inquiries | Intermediate | Email, Slack, CRM |
-| [Data Backup & Sync](./business-operations/data-backup-sync/) | Backup data across multiple platforms | Beginner | Google Drive, Dropbox, S3 |
-| [Social Media Scheduler](./social-media/social-media-scheduler/) | Schedule posts across multiple platforms | Intermediate | Twitter, LinkedIn, Facebook |
-| [Invoice Processing](./business-operations/invoice-processing/) | Automate invoice creation and sending | Advanced | Stripe, QuickBooks, Email |
+| [Chat with a Database using AI](./Chat%20with%20a%20database%20using%20AI/) | Quary a database in natural language | Intermediate | OpenAI API, Postgres BD |
 
 ### Complexity Levels
 

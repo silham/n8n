@@ -1,7 +1,7 @@
 # Chat with a Database using AI 🤖💬
 
 **Created by:** [David Roberts](https://n8n.io/creators/davidn8n/)  
-**Import URL:** github.com/silham/n8n/chat-with-a-database-using-ai  
+**Import URL:** https://raw.githubusercontent.com/silham/n8n/refs/heads/main/Chat%20with%20a%20database%20using%20AI/workflow.json  
 **Complexity:** 🟡 Intermediate  
 **Category:** AI & Data Processing
 
